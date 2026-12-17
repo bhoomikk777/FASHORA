@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FASHORA | Fashion Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS ABOVE ₹999 | NEW SEASON COLLECTION
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <a href="#" class="logo">FASHORA<span>.</span></a>
+
+        <nav>
+            <a href="#shop" data-filter="women">Women</a>
+            <a href="#shop" data-filter="men">Men</a>
+            <a href="#shop" data-filter="women">Western Wear</a>
+            <a href="#shop" data-filter="accessories">Accessories</a>
+        </nav>
+
+        <div class="icons">
+            <a href="#search-input" id="search-link">Search</a>
+            <a href="#cart">Bag (<span id="cart-count">0</span>)</a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-small">THE NEW SEASON COLLECTION</p>
+
+            <h1>Style that<br>speaks for you.</h1>
+
+            <p class="hero-description">
+                Discover fashion that celebrates your individuality.
+                Find your perfect style with FASHORA.
+            </p>
+
+            <a href="#shop" class="hero-btn">SHOP NOW</a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="Burgundy Winter Vibes 🤎 _ Chic & Cozy Street Style (1).jpg"
+                alt="Fashion Collection">
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORY SECTION -->
+    <section class="categories">
+
+        <h2>SHOP BY CATEGORY</h2>
+
+        <p class="section-subtitle">Find your style</p>
+
+        <div class="category-container">
+
+            <a href="#shop" class="category-card" data-filter="women">
+                <span>WOMEN'S WEAR</span>
+            </a>
+
+            <a href="#shop" class="category-card" data-filter="men">
+                <span>MEN'S WEAR</span>
+            </a>
+
+            <a href="#shop" class="category-card" data-filter="accessories">
+                <span>ACCESSORIES</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRENDING PRODUCTS -->
+    <section class="products" id="shop">
+
+        <h2>TRENDING NOW</h2>
+
+        <p class="section-subtitle">
+            Discover styles you'll love
+        </p>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="shop-controls">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search your favourite styles..."
+            >
+
+            <select id="category-filter">
+
+                <option value="all">All Categories</option>
+
+                <option value="women">Women</option>
+
+                <option value="men">Men</option>
+
+                <option value="accessories">Accessories</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCT GALLERY -->
+        <div class="product-container">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card"
+                 data-category="women"
+                 data-product-id="1"
+                 data-price="699">
+
+                <img
+                    src="Burgundy Winter Vibes 🤎 _ Chic & Cozy Street Style (1).jpg"
+                    alt="Winter Wear">
+
+                <h3>Winter Wear</h3>
+
+                <p class="price">Starting at just ₹699</p>
+
+                <button class="add-btn">ADD TO BAG</button>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card"
+                 data-category="women"
+                 data-product-id="2"
+                 data-price="499">
+
+                <img
+                    src="Chic Autumn Outfit Ideas You’ll Love.jpg"
+                    alt="Casual Fashion Outfit">
+
+                <h3>Casual Fashion Outfit</h3>
+
+                <p class="price">Starting at just ₹499</p>
+
+                <button class="add-btn">ADD TO BAG</button>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card"
+                 data-category="accessories"
+                 data-product-id="3"
+                 data-price="199">
+
+                <img
+                    src="download (1).jpg"
+                    alt="Accessories">
+
+                <h3>Accessories</h3>
+
+                <p class="price">Starting at just ₹199</p>
+
+                <button class="add-btn">ADD TO BAG</button>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card"
+                 data-category="men"
+                 data-product-id="4"
+                 data-price="399">
+
+                <img
+                    src="960674164287091685.jpg"
+                    alt="Men's Wear">
+
+                <h3>Men's Wear</h3>
+
+                <p class="price">Starting at just ₹399</p>
+
+                <button class="add-btn">ADD TO BAG</button>
+
+            </div>
+
+        </div>
+
+        <p id="no-results">No products found.</p>
+
+    </section>
+
+
+    <!-- SHOPPING BAG -->
+    <section class="cart" id="cart">
+
+        <h2>MY SHOPPING BAG</h2>
+
+        <div id="cart-items">
+            Your shopping bag is empty.
+        </div>
+
+        <div class="cart-total">
+
+            <h3>Total: ₹<span id="cart-total">0</span></h3>
+
+        </div>
+
+        <button class="checkout-btn" id="checkout-btn">
+            PROCEED TO CHECKOUT
+        </button>
+
+    </section>
+
+
+    <!-- CHECKOUT SECTION -->
+    <section class="checkout" id="checkout">
+
+        <h2>DELIVERY DETAILS</h2>
+
+        <p class="section-subtitle">
+            Almost there! Complete your order.
+        </p>
+
+
+        <form id="checkout-form">
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="Mobile Number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                title="Enter a valid 10 digit mobile number"
+                required
+            >
+
+            <textarea
+                id="customer-address"
+                placeholder="Enter your complete delivery address"
+                required
+            ></textarea>
+
+
+            <label for="payment-method">
+                PAYMENT METHOD
+            </label>
+
+            <select id="payment-method" required>
+
+                <option value="Cash on Delivery">
+                    Cash on Delivery
+                </option>
+
+            </select>
+
+
+            <button type="submit" class="place-order-btn">
+                PLACE ORDER
+            </button>
+
+        </form>
+
+
+        <!-- ORDER CONFIRMATION -->
+        <div id="order-message"></div>
+s
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">FASHORA.</div>
+
+        <p>Fashion is an expression of who you are.</p>
+
+        <p class="copyright">
+            © 2026 FASHORA. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
